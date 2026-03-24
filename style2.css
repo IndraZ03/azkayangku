@@ -168,3 +168,38 @@ body {
     object-fit: cover;
   }
   
+  .floating-img {
+    position: absolute;
+    animation: floatUpDown 4s ease-in-out infinite;
+    z-index: -1;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+  }
+
+  @keyframes floatUpDown {
+    0% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-30px);
+    }
+    100% {
+      transform: translateY(0px);
+    }
+  }
+
+  .float-img-1 {
+    top: 35%;
+    left: 5%;
+    width: 300px;
+    animation-duration: 5s;
+    animation-delay: 0s;
+  }
+
+  .float-img-2 {
+    top: 35%;
+    right: 5%;
+    width: 300px;
+    animation-duration: 6s;
+    animation-delay: 1.5s;
+  }

@@ -50,13 +50,13 @@ document.addEventListener("DOMContentLoaded", function () {
   ];
   
   const blackmail = [
-    "Please",
-    "I'm begging you",
-    "I'm crying",
-    "I'm sad",
+    "Maappinn bebe aku salahhhh",
+    "maapin aku cayangggg",
+    "pliss mbak rara salsabila🥺🥺🥺",
+    "plisss nanti kusopipudin",
     "HUHUHUHU",
-    "Please Say Yes",
-    "I'm gonna cry",
+    "Iyadonk pwisssss",
+    "bebe cantik maap bebe huhu",
   ];
   
   function normal() {
@@ -108,7 +108,24 @@ document.addEventListener("DOMContentLoaded", function () {
         window.open("index1.html", "_blank");
 
     } else {
-        alert("Don't say yes right away, cutie. Play around a bit 😉😘");
+        const messages = [
+            "Yakin nih langsung dimaafin? Jual mahal dikit dong sayang 😉😘",
+            "Eh kok gampang banget? Coba klik 'g' dulu dech",
+            "Buru-buru amat mau dimaafin? dolanan ndisit lah angel ngerti nggawe kie sung",
+            "Jangan langsung 'y udh' dong cayang, coba tombol sebelahnya dulu 🥺💕"
+        ];
+        Swal.fire({
+            title: 'Bebebb Azkayanggg!',
+            text: messages[Math.floor(Math.random() * messages.length)],
+            imageUrl: 'azka.png',
+            imageWidth: 130,
+            imageAlt: 'Cute cat',
+            confirmButtonText: 'ydh',
+            confirmButtonColor: '#ff4f99',
+            backdrop: `
+                rgba(255, 79, 153, 0.4)
+            `
+        });
     }
 }
 
